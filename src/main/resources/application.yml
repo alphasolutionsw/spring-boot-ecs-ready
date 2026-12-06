@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: hello-service
+  lifecycle:
+    # give in-flight requests a few seconds when ECS sends SIGTERM
+    timeout-per-shutdown-phase: 20s
+
+server:
+  port: ${PORT:8080}
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+  info:
+    env:
+      enabled: true
+
+app:
+  greeting: ${APP_GREETING:Hello}
+
+info:
+  app:
+    name: hello-service
+    environment: ${APP_ENV:local}

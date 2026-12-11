@@ -79,4 +79,8 @@ After that, each push to `main` runs the tests, builds an image tagged with the 
 
 ## Need help with something like this?
 
-Dockerising Spring Boot apps and getting them onto ECS is part of what I do. Find Alpha Solutions on Fiverr (`alphasolutionsw`).
+Dockerising Spring Boot apps and getting them onto ECS is part of what I do.
+
+- [Review AWS costs or deploy your app to ECS](https://www.fiverr.com/alphasolutionsw/review-aws-costs-or-deploy-your-app-to-ecs)
+- [Design Spring Boot microservices or review your architecture](https://www.fiverr.com/alphasolutionsw/design-spring-boot-microservices-or-review-architecture)
+- [Alpha Solutions on Fiverr](https://www.fiverr.com/alphasolutionsw)
